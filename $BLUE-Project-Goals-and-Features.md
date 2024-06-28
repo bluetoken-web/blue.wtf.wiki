@@ -6,6 +6,7 @@
    - Prioritize the safety of users' assets.
 
 **Additional Features and Goals:**
+
 2. **DeFi Integration:**
    - Enable staking, lending, and borrowing functionalities directly within the wallet.
 3. **Cross-Chain Compatibility:**
