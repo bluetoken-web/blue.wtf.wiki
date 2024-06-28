@@ -1,4 +1,3 @@
-Welcome to the blue.wtf wiki!
 
 Welcome to the blue.wtf wiki!
 
